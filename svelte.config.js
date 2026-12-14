@@ -10,11 +10,11 @@ const config = {
 
 	kit: {
 		adapter: adapter({
-			// default options are shown. On some platforms
-			// these options are set automatically — see below
+			// No `fallback`: every route is prerendered. A fallback named
+			// index.html would overwrite the prerendered home page with an
+			// empty client-side shell.
 			pages: 'build',
-			assets: 'build',
-			fallback:'index.html'
+			assets: 'build'
 		}),
 		paths: {
 			base: dev ? '' : '',
