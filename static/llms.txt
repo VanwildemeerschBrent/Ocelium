@@ -1,0 +1,13 @@
+# Ocelium
+
+> Ocelium is a digital solutions company. It builds websites, web applications and custom software, and runs digital marketing (SEO, content and online campaigns) that helps businesses grow online.
+
+## Services
+
+- Websites and web applications: fast, accessible websites and web applications, built to be found in search.
+- Custom software: internal tools, integrations between existing systems, and automation of repetitive work.
+- Digital marketing: search engine optimisation, content and online campaigns.
+
+## Pages
+
+- [Home](https://ocelium.io/): services, about and frequently asked questions
