@@ -1,38 +1,41 @@
 <script>
 	import '../app.css';
-	import Bg from '#lib/assets/bg.jpg';
+	import bg from '#lib/assets/bg.webp';
 </script>
 
-<div class="container">
-	<img src={Bg} class="bg" alt="background" />
-	<img src="/logo.svg" class="logo" alt="logo" />
-</div>
+<header class="hero">
+	<img src={bg} class="hero-bg" alt="" width="1200" height="803" fetchpriority="high" />
+	<h1 class="hero-logo">
+		<img src="/logo.svg" alt="Ocelium – Digital Solutions" width="162" height="34" />
+	</h1>
+</header>
 
 <style>
-	.container {
-		width: 100vw;
-		height: 100vh;
+	.hero {
+		position: relative;
+		display: grid;
+		place-items: center;
+		min-height: 100vh;
+		min-height: 100dvh;
 		overflow: hidden;
-		position: relative;
-	}
-	.bg {
-		position: absolute;
-		width: 100vw;
-		height: 100vh;
-		background-size: cover;
-	}
-	.logo {
-		position: relative;
-		display: block;
-		width: 30%;
-		margin: auto;
-		transform: translateY(-50%);
-		top: 50%;
 	}
 
-	@media only screen and (max-width: 600px) {
-		.logo {
-			width: 70%;
-		}
+	.hero-bg {
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		z-index: -1;
+	}
+
+	.hero-logo {
+		width: min(30rem, 80vw);
+	}
+
+	.hero-logo img {
+		display: block;
+		width: 100%;
+		height: auto;
 	}
 </style>
