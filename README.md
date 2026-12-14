@@ -5,7 +5,7 @@ GitHub Pages behind Cloudflare.
 
 ## Development
 
-Requires Node.js 22.17 or later.
+Requires Node.js 24 (see `.nvmrc`, also used by CI) and npm 11.
 
 ```bash
 npm install
