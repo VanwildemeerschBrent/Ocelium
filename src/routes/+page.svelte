@@ -1,7 +1,7 @@
 <script>
   import "../app.css";
-  import Logo from "$lib/assets/logo.svg";
-  import Bg from "$lib/assets/bg.jpg";
+  import Logo from "#lib/assets/logo.svg";
+  import Bg from "#lib/assets/bg.jpg";
 </script>
 
 <div class="container">
