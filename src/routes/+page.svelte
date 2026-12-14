@@ -77,6 +77,25 @@
 </script>
 
 <svelte:head>
+	<title>Ocelium | Software Development & Digital Marketing</title>
+	<meta name="description" content={description} />
+	<link rel="canonical" href="https://ocelium.io/" />
+
+	<meta property="og:type" content="website" />
+	<meta property="og:site_name" content="Ocelium" />
+	<meta property="og:url" content="https://ocelium.io/" />
+	<meta property="og:title" content="Ocelium | Software Development & Digital Marketing" />
+	<meta property="og:description" content={description} />
+	<meta property="og:image" content="https://ocelium.io/og-image.jpg" />
+	<meta property="og:image:width" content="1200" />
+	<meta property="og:image:height" content="630" />
+	<meta property="og:image:alt" content="Ocelium – Digital Solutions logo" />
+	<meta property="og:locale" content="en_US" />
+
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:title" content="Ocelium | Software Development & Digital Marketing" />
+	<meta name="twitter:description" content={description} />
+	<meta name="twitter:image" content="https://ocelium.io/og-image.jpg" />
 	<!-- eslint-disable-next-line svelte/no-at-html-tags -- static, escaped JSON-LD -->
 	{@html jsonLdScript}
 </svelte:head>
