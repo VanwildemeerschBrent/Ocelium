@@ -36,7 +36,50 @@
 	];
 
 	const year = new Date().getFullYear();
+
+	const description =
+		'Ocelium builds websites, web applications and custom software, and runs digital marketing that helps businesses grow online.';
+
+	// Structured data must match the visible content on the page.
+	const jsonLd = {
+		'@context': 'https://schema.org',
+		'@graph': [
+			{
+				'@type': 'Organization',
+				'@id': 'https://ocelium.io/#organization',
+				name: 'Ocelium',
+				url: 'https://ocelium.io/',
+				logo: 'https://ocelium.io/logo.svg',
+				image: 'https://ocelium.io/og-image.jpg',
+				description,
+				knowsAbout: services.map((service) => service.title)
+			},
+			{
+				'@type': 'WebSite',
+				'@id': 'https://ocelium.io/#website',
+				url: 'https://ocelium.io/',
+				name: 'Ocelium',
+				publisher: { '@id': 'https://ocelium.io/#organization' }
+			},
+			{
+				'@type': 'FAQPage',
+				mainEntity: faqs.map((faq) => ({
+					'@type': 'Question',
+					name: faq.question,
+					acceptedAnswer: { '@type': 'Answer', text: faq.answer }
+				}))
+			}
+		]
+	};
+
+	// Escape "<" so the JSON can never close the surrounding script tag.
+	const jsonLdScript = `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</${'script'}>`;
 </script>
+
+<svelte:head>
+	<!-- eslint-disable-next-line svelte/no-at-html-tags -- static, escaped JSON-LD -->
+	{@html jsonLdScript}
+</svelte:head>
 
 <header class="hero">
 	<img src={bg} class="hero-bg" alt="" width="1200" height="803" fetchpriority="high" />
