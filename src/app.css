@@ -129,6 +129,10 @@ table {
 }
 
 /* Site base styles */
+.app {
+	display: contents;
+}
+
 :root {
 	--ink: #111;
 	--muted: #555;
