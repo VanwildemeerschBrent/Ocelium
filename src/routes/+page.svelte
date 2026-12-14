@@ -1,12 +1,11 @@
 <script>
 	import '../app.css';
-	import Logo from '#lib/assets/logo.svg';
 	import Bg from '#lib/assets/bg.jpg';
 </script>
 
 <div class="container">
 	<img src={Bg} class="bg" alt="background" />
-	<img src={Logo} class="logo" alt="logo" />
+	<img src="/logo.svg" class="logo" alt="logo" />
 </div>
 
 <style>
